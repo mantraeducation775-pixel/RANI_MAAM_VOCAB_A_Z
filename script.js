@@ -1,0 +1,20 @@
+const sets = [["Set 1 \u2013 Word A", "https://script.google.com/macros/s/AKfycbyYybUAhY96266yZ8zS_2IVsqo0u3b95yLwt96LDizm-sgx8BqICn3bgkBC5HlekcBA/exec"], ["Set 2 \u2013 Word B", "https://script.google.com/macros/s/AKfycbwPXIDanPqoxEs-ULHxcXe9G-tt25M1I2AaHxwPPKQhIq2lK3YFoL3qUtwT2F0w3M21/exec"], ["Set 3 \u2013 Word C", "https://script.google.com/macros/s/AKfycbzvRIfUx2Uh4SUPtiejumvS6t0q0uJt4-TlDlJHeYt8-cfLZ3iDQZKKZaLlKbYSAJNT/exec"], ["Set 4 \u2013 Word D", "https://script.google.com/macros/s/AKfycbyXgMdNcX79V42moT5FAYzoA5-yhH929dx1-Fls80-lM9SMwtlX64iZlhbMP5Dd6uiQGg/exec"], ["Set 5 \u2013 Word E", "https://script.google.com/macros/s/AKfycbxiaGOiY6ps08ysvBH0P6ELiRXGMFAIZfUTj_QNxAV64ZtSTFRqpp09DxtdvfPatU6L/exec"], ["Set 6 \u2013 Word F", "https://script.google.com/macros/s/AKfycbz2WBckpPvdIgKRjOJ31acTBNWgrW8--yZS1pj3cjcpFlwWJa0_oTzcaM2MnyDq5kumNQ/exec"], ["Set 7 \u2013 Word G", "https://script.google.com/macros/s/AKfycbwQ2i5YAqFh8W8HzmdE05F4boaEMpEM4qtMzfT22scQkiaFfK8oolyqTOgomBlGjjjjuw/exec"], ["Set 8 \u2013 Word H", "https://script.google.com/macros/s/AKfycbxwBZFBlHVokmnpCB6fxycrdqGTix64ehyk1pdCri1j01UiMHwgf1OoLrLR8gbLio6Agw/exec"], ["Set 9 \u2013 Word I", "https://script.google.com/macros/s/AKfycbzqzEYXaT_ZOzhf-KBLOBL6fPAHXcjncIUMVsst7sqdDjqMGeHwqOwnWNAvqX6HagLUOg/exec"], ["Set 10 \u2013 Word J", "https://script.google.com/macros/s/AKfycbyQQgCAO4sFzOg21acAKvhHTYq8DxUTtN4Le3qVHq3iSBMgJXVXjvPfixZu91EOaCHy1g/exec"], ["Set 11 \u2013 Word K", "https://script.google.com/macros/s/AKfycbxrTyBoOc3R5fCDxDEMWsOW6TQSgSWq_PKwSRRgG1TxmDqvx-SQvKMIzxV8GzrWv9Qoyw/exec"], ["Set 12 \u2013 Word L", "https://script.google.com/macros/s/AKfycbygFxDuPOdcIuuT2rjeGYS5oQe-FmHDbqb7-856hmd-Q1i0Iwq0nlC5c3vUX8VkvCdGVg/exec"], ["Set 13 \u2013 Word M", "https://script.google.com/macros/s/AKfycbwHX2A5b6wk_LystYNoo-1akUEcZ6kGV-fORe4UObj3BmtPhpQfddfNuB8N7DyVW0IX/exec"], ["Set 14 \u2013 Word N", "https://script.google.com/macros/s/AKfycbzV6fYdFROXO16Hxc3a4EF363VBiqkI51oidDvCaOgo6HzdpWkbQSwTfSXpUoumQpreJA/exec"], ["Set 15 \u2013 Word O", "https://script.google.com/macros/s/AKfycbzZ8dgV07Yy64VAYOpZcY9LA1MOFmuF7Br6Ue48M50cYhVLtoF6xUYm6vtzQgs-PBCCiA/exec"], ["Set 16 \u2013 Word P", "https://script.google.com/macros/s/AKfycbwm_9OpXLC3FiX-swQL5R_awxTa2XZxcUq8mijCXKQR1IElJVMKnWE_bHQ1-po-zVgcxw/exec"], ["Set 17 \u2013 Word Q", "https://script.google.com/macros/s/AKfycbxbBVjMRgO31ZOWlpZHBCellql8i5OOPNshcXTI2-Zt7uRYpGFXcZg4JK6ZWCj9b0af/exec"], ["Set 18 \u2013 Word R", "https://script.google.com/macros/s/AKfycby7DrIa6DaGEWArKvvgb6KHwnSbVRY0kNTmw2HncZ32PDZhxWAKKfVB1lYzhJJPSL2khQ/exec"], ["Set 19 \u2013 Word S", "https://script.google.com/macros/s/AKfycbxzDNO0d8Ye-YHGSTqquiZxXlz2CmYcDyRLKQlMG4QBCM9rqp-mFCIh_ubLLOBxZ_Og/exec"], ["Set 20 \u2013 Word T", "https://script.google.com/macros/s/AKfycbwenWd1LIXSY8khqCsTJ36oiU78HjbDlrBYwXwh4Hbfop2kOLAE1S1LLiyja1DGpTKb/exec"], ["Set 21 \u2013 Word U", "https://script.google.com/macros/s/AKfycbzkYSLYOoeoz0kEDn5X_ARfF7YkhrGEsQ-xocQ2rBIApxR1zU1Mz-zUuHb_cs0vHsX-6w/exec"], ["Set 22 \u2013 Word V", "https://script.google.com/macros/s/AKfycbzMbgqmK8e-MB_vnkEB5PtgooOzrn_Yfg_X5W0w5pDDJyr7RFuwrrj-r9jCNjzhsLWO3g/exec"], ["Set 23 \u2013 Word W", "https://script.google.com/macros/s/AKfycbwmZej1ISbw-9tRMgrKWKan9Va3gOdWtitw2QWlLN_J7YfYClKyDynQhRErVznMpEf_3g/exec"], ["Set 24 \u2013 Word X", "https://script.google.com/macros/s/AKfycbxGifr4lGiZTs8IwOgIltX94u9wkrpjWWtNygSyBWwvwJfA6dcTrh7tSWMHkYgCczhQyw/exec"], ["Set 25 \u2013 Word Y", "https://script.google.com/macros/s/AKfycbzXalAu3jZL-j_a5w-CRMVQUX9AqSY_kp52WRazdQjah4xpc8p1XRseft3khVTLU2w-yg/exec"], ["Set 26 \u2013 Word Z", "https://script.google.com/macros/s/AKfycbxLbIisDI9wD8_ddbXmyDKjEBgYexSn8Uv9KReuViCGRwmuAycNc5rfQg5aEEJXrL1qXw/exec"]];
+
+const container = document.getElementById("container");
+
+sets.forEach(s=>{
+let card=document.createElement("div");
+card.className="card";
+
+let title=document.createElement("h3");
+title.innerText=s[0];
+
+let btn=document.createElement("button");
+btn.innerText="Start";
+btn.onclick=()=>{window.open(s[1],"_blank")};
+
+card.appendChild(title);
+card.appendChild(btn);
+
+container.appendChild(card);
+});
